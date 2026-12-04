@@ -1,0 +1,33 @@
+# robots.txt — cgptplus.com
+# 明确放行 AI 搜索爬虫（ChatGPT / Perplexity / Claude / 豆包等），不要拦它们，否则 AI 搜不到这个站。
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://cgptplus.com/sitemap.xml

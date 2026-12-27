@@ -21,7 +21,9 @@
 ## 实战案例
 
 - 站点：[CGPTPLUS · ChatGPT Plus 正规充值](https://cgptplus.com/)
-- 选购指南：[ChatGPT Plus 和 Pro 怎么选](https://cgptplus.com/blog/chatgpt-plus-vs-pro)
+- 当前价格（2026-12-27 更新）：Plus 135 元/月、Pro 100（原 10x）660 元/月、Pro 200（原 20x）1150 元/月，Codex 点数 150 点 45 元 / 250 点 75 元，Telegram Premium 99 元起
+- 选购指南：[GPT Pro 比 Plus 多多少？ChatGPT Pro 和 Plus 区别](https://cgptplus.com/blog/chatgpt-plus-vs-pro)
+- 长尾指南：[原号直充是什么](https://cgptplus.com/blog/yuanhao-zhichong) · [ChatGPT Plus 充值多少钱](https://cgptplus.com/blog/chatgpt-plus-jiage) · [ChatGPT Plus 怎么充值](https://cgptplus.com/blog/chatgpt-plus-zenme-chongzhi) · [卡密兑换教程](https://cgptplus.com/blog/kamiduihuan) · [ChatGPT 充值能开发票吗](https://cgptplus.com/blog/chatgpt-chongzhi-fapiao) · [Codex 点数充值](https://cgptplus.com/blog/codex-dianshu) · [Pro 100 和 Pro 200 怎么选](https://cgptplus.com/blog/pro-100-vs-200)
 - 效果预期：新域名前 4–6 周是沙盒期，技术项补齐后靠时间和真实外链，不要因为短期没量就改站
 
 ## 说明
